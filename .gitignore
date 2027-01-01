@@ -1,0 +1,8 @@
+# Compiled executable
+CppLearning
+
+# Object files
+*.o
+
+#Build directories
+build/
